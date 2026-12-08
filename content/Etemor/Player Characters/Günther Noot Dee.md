@@ -19,4 +19,4 @@ Kieran
 - Knows of [[Etemor/Player Characters/Kulum Mangletang|Kulum Mangletang]] through his family.
 ## Art / Inspiration
 
-
+![[Corvum Assassin - Gunther.png]]

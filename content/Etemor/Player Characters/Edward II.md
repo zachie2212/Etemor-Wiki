@@ -16,3 +16,4 @@ Jude
 - [[Etemor/Player Characters/Silas Silvertongue|Silas Silvertongue]]. Used to go to his tavern every now and then.
 
 ## Art / Inspiration
+![[Marketplace Guard - Edward.png]]

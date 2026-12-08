@@ -16,3 +16,4 @@ Gus
 
 ## Art / Inspiration
 
+![[Human Monk - Kulum.png]]

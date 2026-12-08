@@ -20,3 +20,5 @@ Sam
 - [[Etemor/Player Characters/Backstory Details/Silas Silvertongue Backstory|Silas Silvertongue Backstory]]
 
 ## Art / Inspiration
+
+![[Ito (Tiefling Pirate) - Silas.png]]

@@ -21,3 +21,4 @@ Ross
 - Originally from the Kingdom of [[Monolithios]] in [[Mount Celestia]].
 
 ## Art / Inspiration
+![[Aasimar Barbarian - Dion.png]]
