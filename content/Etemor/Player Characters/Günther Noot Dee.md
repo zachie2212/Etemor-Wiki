@@ -10,9 +10,9 @@ Kieran
 **Günther Noot Dee**
 ## Character Description
 
-| Species                | Class | Subclass |
-| ---------------------- | ----- | -------- |
-| Penguin (Fey Birdfolk) | Rogue |          |
+| Species                | Class | Subclass  |
+| ---------------------- | ----- | --------- |
+| Penguin (Fey Birdfolk) | Rogue | Soulknife |
 
 ## Connections
 - Originally from [[Thawdenn]], in the frigid regions of [[Etemor/Material Plane/Alideus/North Alideus/index|North Alideus]].

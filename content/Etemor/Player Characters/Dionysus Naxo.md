@@ -15,7 +15,7 @@ Ross
 
 | Species | Class   | Subclass |
 | ------- | ------- | -------- |
-| Aasimar | Fighter |          |
+| Aasimar | Fighter | Champion |
 
 ## Connections
 - Originally from the Kingdom of [[Monolithios]] in [[Mount Celestia]].

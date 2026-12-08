@@ -7,9 +7,9 @@ Stefan
 
 ## Character Description
 
-| Species | Class   | Subclass |
-| ------- | ------- | -------- |
-| Human   | Warlock |          |
+| Species | Class   | Subclass     |
+| ------- | ------- | ------------ |
+| Human   | Warlock | Fiend Patron |
 ## Connections
 - [[Etemor/Player Characters/Silas Silvertongue|Silas Silvertongue]] - Patron at [[The Pelican's Head]]. Has performed there a few times.
 - Originally from the Southern desert island [[Sethland]].

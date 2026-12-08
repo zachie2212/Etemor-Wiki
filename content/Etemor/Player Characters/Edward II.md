@@ -7,9 +7,9 @@ Jude
 
 ## Character Description
 
-| Species | Class   | Subclass |
-| ------- | ------- | -------- |
-| Human   | Paladin |          |
+| Species | Class   | Subclass          |
+| ------- | ------- | ----------------- |
+| Human   | Paladin | Oath of the Crown |
 ## Connections
 - Originally from the Kingdom of [[Kivalon|Kivalon]], far to the East of [[Etemor/Material Plane/Alideus/index|Alideus]].
 - One of the sons of the [[House Kivalon]]

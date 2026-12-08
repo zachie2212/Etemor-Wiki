@@ -7,9 +7,10 @@ Gus
 
 ## Character Description
 
-| Species               | Class   | Subclass |
-| --------------------- | ------- | -------- |
-| Goliath (Cloud Giant) | Warlock |          |
+| Species               | Class   | Subclass     |
+| --------------------- | ------- | ------------ |
+| Goliath (Cloud Giant) | Warlock | Genie Patron |
+
 
 ## Connections
 - From the mountain city [[Etemor/Material Plane/Alideus/North Alideus/Horst Konigreich|Horst Konigreich]] in [[Etemor/Material Plane/Alideus/North Alideus/index|North Alideus]].

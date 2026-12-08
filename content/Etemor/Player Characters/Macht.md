@@ -10,10 +10,10 @@ Seb
 ## Character Description
 Tiefling with magic crystals embedded in his skin to focus his natural magic ability. Bears the mark of a Raven carved into him.
 
-| Species             | Class    | Subclass |
-| ------------------- | -------- | -------- |
-| Tiefling (Infernal) | Sorcerer |          |
-|                     |          |          |
+| Species             | Class    | Subclass  |
+| ------------------- | -------- | --------- |
+| Tiefling (Infernal) | Sorcerer | Spellfire |
+
 ## Connections
 - 
 ## Art / Inspiration

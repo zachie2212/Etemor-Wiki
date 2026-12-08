@@ -11,9 +11,9 @@ Sam
 
 ## Character Description
 
-| Species  | Class | Subclass |
-| -------- | ----- | -------- |
-| Tiefling | Bard  |          |
+| Species  | Class | Subclass            |
+| -------- | ----- | ------------------- |
+| Tiefling | Bard  | College of Whispers |
 
 ## Connections
 - Originally from [[Etemor/Material Plane/Alideus/Curan Kingdom/Brittlefront|Brittlefront]] in the [[Etemor/Material Plane/Alideus/Curan Kingdom/index|Curan Kingdom]].
